@@ -157,7 +157,7 @@ def get_lmstudio_completion(endpoint, auth_type, auth_key, prompt, context_windo
                     f"API call got non-200 response code (code={response.status_code}, msg={response.text}) for address: {URI}."
                     + f" Make sure that the LM Studio local inference server is running and reachable at {URI}."
                 )
-    except:
+    except Exception:
         # TODO handle gracefully
         raise
 

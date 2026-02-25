@@ -42,7 +42,7 @@ def get_llamacpp_completion(endpoint, auth_type, auth_key, prompt, context_windo
                 + f" Make sure that the llama.cpp server is running and reachable at {URI}."
             )
 
-    except:
+    except Exception:
         # TODO handle gracefully
         raise
 

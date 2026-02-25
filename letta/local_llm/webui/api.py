@@ -44,7 +44,7 @@ def get_webui_completion(endpoint, auth_type, auth_key, prompt, context_window, 
                 + f" Make sure that the web UI server is running and reachable at {URI}."
             )
 
-    except:
+    except Exception:
         # TODO handle gracefully
         raise
 

@@ -50,7 +50,7 @@ def get_vllm_completion(endpoint, auth_type, auth_key, model, prompt, context_wi
                 + f" Make sure that the vLLM server is running and reachable at {URI}."
             )
 
-    except:
+    except Exception:
         # TODO handle gracefully
         raise
 

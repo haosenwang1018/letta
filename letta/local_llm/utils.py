@@ -127,7 +127,7 @@ def num_tokens_from_functions(functions: List[dict], model: str = "gpt-4"):
                                 # Disable this for now for MCP
                                 continue
                                 # logger.warning(f"num_tokens_from_functions: Unsupported field {field} in function {function}")
-                        except:
+                        except Exception:
                             logger.error(f"Failed to encode field {field} with value {v}")
                             raise
                 function_tokens += 11
