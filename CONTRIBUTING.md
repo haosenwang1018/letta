@@ -49,6 +49,7 @@ CREATE DATABASE letta OWNER letta;
 
 -- 4. Enable the pgvector extension for vector embeddings
 CREATE EXTENSION IF NOT EXISTS vector;
+```
 
 Setup the environment variable to tell letta code to contact PostgreSQL database:
 ```shell
@@ -103,7 +104,7 @@ Now, the world is your oyster! Go ahead and craft your fabulous changes. 🎨
 
 
 #### Handling Database Migrations
-If you are running Letta for the first time, your database will be automatically be setup. If you are updating Letta, you may need to run migrations. To run migrations, use the following command:
+If you are running Letta for the first time, your database will be automatically set up. If you are updating Letta, you may need to run migrations. To run migrations, use the following command:
 ```shell
 uv run alembic upgrade head
 ```
